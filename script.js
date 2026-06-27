@@ -1,0 +1,1 @@
+const m=['i love youuu❤️', 'i miss youuu😿', '💋', '🫂', 'goodluck, my nini🧸', 'studywell! 📚'];document.onclick=e=>{let d=document.createElement('div');d.className='i';d.style.left=e.clientX+'px';d.style.top=e.clientY+'px';d.textContent='🐱 '+m[Math.floor(Math.random()*m.length)]+' ✨🌸🐾';document.body.appendChild(d);setTimeout(()=>d.remove(),5000)}
